@@ -2,8 +2,6 @@
 
 [English](https://github.com/NGerasimoB/NGerasimoB/blob/main/README.en.md) · [Как установить](#install)
 
-Я - экс-управляющий трейдер швейцарского банка. Основатель **Gerasimov Trading**. Разрабатываю и адаптирую навыки для ИИ-агентов. Здесь собрал инструменты для работы с рынком, обучения и автоматизации повседневных задач.
-
 **С чего начать?** Для разбора акции открой [TV Line](https://github.com/NGerasimoB/tv-line#readme). Если у тебя часовая запись планёрки, [Transcribe Local Media](https://github.com/NGerasimoB/Transcribe-Local-Media-NG#readme) даст текст с таймкодами, а [Summ 2](https://github.com/NGerasimoB/adaptive-summary-ng#readme) выделит решения и задачи.
 
 ## Трейдинг и финансы

@@ -2,8 +2,6 @@
 
 [Русский](https://github.com/NGerasimoB/NGerasimoB/blob/main/README.md) · [How to install](#install)
 
-I’m a former managing trader at a Swiss bank and the founder of **Gerasimov Trading**. I build and adapt AI agent skills for market analysis, teaching and everyday work.
-
 **Where to start?** For stock analysis, try [TV Line](https://github.com/NGerasimoB/tv-line#readme). For an hour-long meeting, use [Transcribe Local Media](https://github.com/NGerasimoB/Transcribe-Local-Media-NG#readme) to get a timestamped transcript, then [Summ 2](https://github.com/NGerasimoB/adaptive-summary-ng#readme) to extract decisions and tasks.
 
 ## Trading and finance
