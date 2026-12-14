@@ -28,16 +28,26 @@
 | [Research Tools](https://github.com/NGerasimoB/research-tools#readme) | Find papers, assess evidence and verify quotes against original sources. |
 | [Dad Plan](https://github.com/NGerasimoB/dad-plan#readme) | Write step-by-step instructions in Russian with checks for beginners. |
 
+## Sales
+
+| Skill | What you can do |
+| :--- | :--- |
+| [Sales Super Skill](https://github.com/NGerasimoB/sales-super-skill#readme) | Prepare for calls, review sales conversations and choose the next step for a deal. |
+
 ## Planning
 
 | Skill or kit | What you can do |
 | :--- | :--- |
-| [Planning Tools](https://github.com/NGerasimoB/planning-tools#readme) | Build a 12-week plan and compare decisions with their eventual outcomes. |
+| [Decision Journal](https://github.com/NGerasimoB/decision-journal#readme) | Record decisions, predictions and actual outcomes without rewriting the original rationale. |
+| [Twelve Week Year](https://github.com/NGerasimoB/twelve-week-year#readme) | Plan a 12-week cycle, balance workload and review weekly results. |
+| [Planning Tools](https://github.com/NGerasimoB/planning-tools#readme) | Both planning skills in one bundle. |
 
 ## Automation and development
 
 | Skill or kit | What you can do |
 | :--- | :--- |
+| [PO · Prompt Optimizer](https://github.com/NGerasimoB/po#readme) | Turns rough notes or dictation into three ready-to-use prompts. Refine the chosen one separately. |
+| [Writing Skills](https://github.com/NGerasimoB/writing-skills#readme) | Create reusable agent skills and test their behavior on representative tasks. |
 | [GitHub Manager](https://github.com/NGerasimoB/github-manager#readme) | Find existing skills, check for duplicates and prepare bilingual repository guides. |
 | [Ponytail](https://github.com/NGerasimoB/ponytail#readme) | Simplify code without dropping requirements or changing behavior. |
 | [Windows Disk Cleanup](https://github.com/NGerasimoB/windows-disk-cleanup#readme) | Identify what uses disk space and review selected files before cleanup. |

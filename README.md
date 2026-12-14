@@ -28,16 +28,26 @@
 | [Research Tools](https://github.com/NGerasimoB/research-tools#readme) | Найти научные работы, оценить доказательства и проверить цитаты по первоисточникам. |
 | [Dad Plan](https://github.com/NGerasimoB/dad-plan#readme) | Объяснить задачу новичку по шагам и показать, как проверить результат. |
 
+## Продажи
+
+| Навык | Что можно сделать |
+| :--- | :--- |
+| [Sales Super Skill](https://github.com/NGerasimoB/sales-super-skill#readme) | Подготовка к звонкам, разбор переписки и выбор следующего шага по сделке. |
+
 ## Планирование
 
 | Навык или комплект | Что можно сделать |
 | :--- | :--- |
-| [Planning Tools](https://github.com/NGerasimoB/planning-tools#readme) | Составить план на 12 недель и вести дневник решений: что ожидал и что получилось. |
+| [Decision Journal](https://github.com/NGerasimoB/decision-journal#readme) | Дневник решений: что выбрал, на что рассчитывал и что получилось на деле. |
+| [Twelve Week Year](https://github.com/NGerasimoB/twelve-week-year#readme) | Планирование на 12 недель с проверкой нагрузки и разбором результатов каждой недели. |
+| [Planning Tools](https://github.com/NGerasimoB/planning-tools#readme) | Оба навыка планирования в одном комплекте. |
 
 ## Автоматизация и разработка
 
 | Навык или комплект | Что можно сделать |
 | :--- | :--- |
+| [PO · Prompt Optimizer](https://github.com/NGerasimoB/po#readme) | Превращает черновик или диктовку в три готовых промпта. Выбранный вариант можно доработать отдельно. |
+| [Writing Skills](https://github.com/NGerasimoB/writing-skills#readme) | Создание навыков для ИИ-агентов и проверка их поведения на реальных задачах. |
 | [GitHub Manager](https://github.com/NGerasimoB/github-manager#readme) | Найти опубликованные навыки, проверить дубли и оформить репозиторий на двух языках. |
 | [Ponytail](https://github.com/NGerasimoB/ponytail#readme) | Упростить код, сохранив требования и поведение программы. |
 | [Windows Disk Cleanup](https://github.com/NGerasimoB/windows-disk-cleanup#readme) | Найти, что занимает место на диске, и проверить список файлов перед очисткой. |
