@@ -18,6 +18,7 @@
 | [Transcribe Local Media](https://github.com/NGerasimoB/Transcribe-Local-Media-NG#readme) | Получить расшифровку с таймкодами на своём ПК. Windows и NVIDIA. |
 | [Summ 2](https://github.com/NGerasimoB/adaptive-summary-ng#readme) | Собрать итоги встречи, отделить решения от предложений и найти открытые вопросы. |
 | [Media Studio](https://github.com/NGerasimoB/media-studio#readme) | Смонтировать урок, нарезать интервью или собрать анимацию под голос. |
+| [Motion Design](https://github.com/NGerasimoB/motion-design#readme) | Подобрать ритм, плавность и порядок движения элементов с помощью навыка LottieFiles. |
 | [Brag](https://github.com/NGerasimoB/brag#readme) | Сделать проморолик продукта или показать одно действие в коротком демо с Brag Slim. |
 
 ## Обучение и исследования

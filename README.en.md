@@ -18,6 +18,7 @@
 | [Transcribe Local Media](https://github.com/NGerasimoB/Transcribe-Local-Media-NG#readme) | Transcribe recordings locally with timestamps. Windows with NVIDIA. |
 | [Summ 2](https://github.com/NGerasimoB/adaptive-summary-ng#readme) | Turn a meeting into decisions, proposals and open questions. |
 | [Media Studio](https://github.com/NGerasimoB/media-studio#readme) | Edit a lesson, cut an interview into clips or animate a voice-over. |
+| [Motion Design](https://github.com/NGerasimoB/motion-design#readme) | Plan timing, easing and transitions with the LottieFiles skill. |
 | [Brag](https://github.com/NGerasimoB/brag#readme) | Create a product launch video or show a single interaction with Brag Slim. |
 
 ## Teaching and research
