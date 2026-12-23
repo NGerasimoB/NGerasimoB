@@ -9,6 +9,7 @@
 | Skill or kit | What you can do |
 | :--- | :--- |
 | [TV Line](https://github.com/NGerasimoB/tv-line#readme) | Compare a stock with five TV Line GT levels and mark options volume spikes in TradingView. |
+| [Pine Script Dev](https://github.com/NGerasimoB/pine-script-dev#readme) | Develop and review TradingView indicators, strategies and libraries in Pine Script. |
 | [Nalog IP](https://github.com/NGerasimoB/nalog-ip#readme) | Reconcile bank records and estimate the tax account top-up for Russian sole proprietors on the simplified tax system. |
 
 ## Video and content
@@ -18,8 +19,11 @@
 | [Transcribe Local Media](https://github.com/NGerasimoB/Transcribe-Local-Media-NG#readme) | Transcribe recordings locally with timestamps. Windows with NVIDIA. |
 | [Summ 2](https://github.com/NGerasimoB/adaptive-summary-ng#readme) | Turn a meeting into decisions, proposals and open questions. |
 | [Media Studio](https://github.com/NGerasimoB/media-studio#readme) | Edit a lesson, cut an interview into clips or animate a voice-over. |
+| [Opus Sound Layer](https://github.com/NGerasimoB/opus-sound-layer#readme) | Sync effects to video, mix speech with music and review the finished track. |
 | [Motion Design](https://github.com/NGerasimoB/motion-design#readme) | Plan timing, easing and transitions with the LottieFiles skill. |
+| [Figma Console MCP](https://github.com/NGerasimoB/figma-console-mcp#readme) | Connect Codex to Figma Desktop through Desktop Bridge, from locating a frame to producing an editable layout. |
 | [Brag](https://github.com/NGerasimoB/brag#readme) | Create a product launch video or show a single interaction with Brag Slim. |
+| [OGG to MP3 for VK](https://github.com/NGerasimoB/ogg-to-mp3-vk#readme) | Convert OGG/Opus voice messages and podcasts to MP3 for VK locally. |
 
 ## Teaching and research
 
@@ -34,6 +38,7 @@
 | Skill | What you can do |
 | :--- | :--- |
 | [Sales Super Skill](https://github.com/NGerasimoB/sales-super-skill#readme) | Prepare for calls, review sales conversations and choose the next step for a deal. |
+| [Marketing Test](https://github.com/NGerasimoB/marketing-test#readme) | Check what a reader expects from an ad and what they actually find after clicking. |
 
 ## Planning
 
@@ -49,7 +54,9 @@
 | :--- | :--- |
 | [PO · Prompt Optimizer](https://github.com/NGerasimoB/po#readme) | Turns rough notes or dictation into three ready-to-use prompts. Refine the chosen one separately. |
 | [Writing Skills](https://github.com/NGerasimoB/writing-skills#readme) | Create reusable agent skills and test their behavior on representative tasks. |
+| [Diagnosing Superpowers](https://github.com/NGerasimoB/diagnosing-superpowers#readme) | Trace repeated work, missed requirements and unsupported conclusions in an agent session. |
 | [GitHub Manager](https://github.com/NGerasimoB/github-manager#readme) | Find existing skills, check for duplicates and prepare bilingual repository guides. |
+| [GenOffice](https://github.com/NGerasimoB/genoffice#readme) | Create, convert and inspect documents through the local GenOffice CLI. |
 | [Ponytail](https://github.com/NGerasimoB/ponytail#readme) | Simplify code without dropping requirements or changing behavior. |
 | [Windows Disk Cleanup](https://github.com/NGerasimoB/windows-disk-cleanup#readme) | Identify what uses disk space and review selected files before cleanup. |
 
