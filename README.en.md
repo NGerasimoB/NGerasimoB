@@ -28,6 +28,7 @@
 <tr><td valign="top"><a href="https://github.com/NGerasimoB/sales-super-skill#readme">Sales Super Skill</a></td><td>Prepare for a call or review a sales conversation. Find the buyer’s unanswered question and draft a reply.</td></tr>
 <tr><td valign="top"><a href="https://github.com/NGerasimoB/marketing-test#readme">Marketing Test</a></td><td>Compare what a reader expects from an ad with what the landing page offers. Spot where the promise and the terms diverge.</td></tr>
 <tr><th colspan="2" align="left"><h3>Planning</h3></th></tr>
+<tr><td valign="top"><a href="https://github.com/NGerasimoB/local-plan#readme">Local Plan</a></td><td>Work out what you want and how to get there in chat. Save only the finished plan as a local Markdown file, without Pages.</td></tr>
 <tr><td valign="top"><a href="https://github.com/NGerasimoB/decision-journal#readme">Decision Journal</a></td><td>Record why you chose one option over another and what you expected. Compare the outcome with your original reasoning later.</td></tr>
 <tr><td valign="top"><a href="https://github.com/NGerasimoB/twelve-week-year#readme">Twelve Week Year</a></td><td>Turn a goal into a 12-week schedule that fits your available hours. Spot overloaded weeks and review progress as you go.</td></tr>
 <tr><td valign="top"><a href="https://github.com/NGerasimoB/planning-tools#readme">Planning Tools</a></td><td>Install Decision Journal and Twelve Week Year together. Track execution in the plan and record why you changed course in the journal.</td></tr>
